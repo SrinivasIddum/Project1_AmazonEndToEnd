@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="browser" value="chrome"></parameter>
+    <classes>
+      <class name="endToEnd.AmazonProject.TestCase1_LoginToAmazon"/>
+      	<class name="endToEnd.AmazonProject.TestCase2_LoginToAmazon_Logout"/>
+      	<class name="endToEnd.AmazonProject.TestCase3_LoginSearching"/>
+      <class name="endToEnd.AmazonProject.TestCase4_LoginAddToCart"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
